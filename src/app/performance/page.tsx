@@ -1,3 +1,5 @@
+import NavbarPage from "../../component/Header";
+
 const PerformancePage = () => {
   return (
     <div>
